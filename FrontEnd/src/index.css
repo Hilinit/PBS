@@ -1,0 +1,29 @@
+/* ─────────────────────────────────────────────────────────────
+   index.css — global stillər
+   Tailwind direktiv-ləri + əlavə animasiyalar + scrollbar
+───────────────────────────────────────────────────────────── */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  body { margin: 0; -webkit-font-smoothing: antialiased; }
+
+  /* Select option-ların arxa fonu */
+  select option { background: white; color: #374151; }
+
+  /* Xüsusi scrollbar görünüşü */
+  ::-webkit-scrollbar { width: 5px; height: 5px; }
+  ::-webkit-scrollbar-thumb { background: #e5e7eb; border-radius: 4px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+}
+
+@layer utilities {
+  /* TxRow-da istifadə olunan giriş animasiyası */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(8px); }
+    to   { opacity: 1; transform: translateY(0);   }
+  }
+}
